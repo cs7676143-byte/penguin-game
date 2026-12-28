@@ -1,1 +1,0 @@
-Place all files for cue-king-pool here. The game's entry file must be named index.html.
